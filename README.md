@@ -979,6 +979,15 @@ suggestions. All processing stays local by default — no data leaves the machin
 <br>
 
 <details>
+  <summary><b>Horus Solarized</b> <img src="https://badgen.net/github/stars/ambitiouztraders01-sudo/horus-solarized-theme" height="14"/> - <i>Solarized-derived dark hues for OpenCode on the default token tree</i></summary>
+  <blockquote>
+    A dark-mode OpenCode V2 theme retaining the default token tree and light mode, with dark hue scales derived from the Solarized palette (Solarized base colors for neutrals, Solarized accents for red/orange/yellow/green/cyan/blue/purple).
+    <br><br>
+    <a href="https://github.com/ambitiouztraders01-sudo/horus-solarized-theme">🔗 <b>View Repository</b></a>
+  </blockquote>
+</details>
+
+<details>
   <summary><b>OpenCode Light Themes</b> <img src="https://badgen.net/github/stars/fatihtoprakk/opencode-light-themes" height="14"/> - <i>A curated collection of 21 light color themes for OpenCode</i></summary>
   <blockquote>
     The largest collection of light themes for OpenCode. Includes 21 carefully crafted light themes converted from popular VS Code themes — scaefy-light (Atom One Light), Solarized Light, Vivid Light, Coffee Cream, GitHub Light, Quiet Light, Bluloco Light, Brackets Light Pro, NetBeans Light, Ysgrifennwr, Hop Light, GitHub Plus, Classic Light, HC Flurry, all Milkshake variants, and more. Bilingual (EN/TR) documentation and one-command install script included.
